@@ -21,6 +21,10 @@ A responsive landing page created as part of **Prodesk IT Sprint 1**. The goal o
 
 ![Moblie lighthouse score](docs/mobliescore.png)
 
+#Video drive link
+
+link : https://drive.google.com/file/d/1xTtmR731BHHvB0ouVjJNPqthKj7QCVCu/view?usp=sharing
+
 ## Features
 
 ### Phase 1 – Base MVP
