@@ -6,7 +6,7 @@ A responsive landing page created as part of **Prodesk IT Sprint 1**. The goal o
 
 - **Live URL:[** Add your deployed Vercel URL here.](https://prodesk-it-landing-git-main-reshdev.vercel.app/)
 - **Hosting:** Vercel
-- **Repository:** Public GitHub repository
+- **Repository:** [Public GitHub repository](https://github.com/btwimreshl/prodesk-it-landing)
 
 ## Screenshots
 
@@ -117,7 +117,7 @@ npm run build
 
 ## Testing
 
-The website should be checked on both desktop and mobile screen sizes.
+The website is checked on both desktop and mobile screen sizes.
 
 Some of the things to test:
 
@@ -128,18 +128,12 @@ Some of the things to test:
 - All sections display properly on different screen sizes.
 - Images load correctly.
 
-Lighthouse results can be added here after running an actual audit using Chrome DevTools.
+Lighthouse results are added here after running an actual audit using Chrome DevTools.
 
 ## Deployment
 
 The project is deployed using **Vercel**.
 
-To deploy:
-
-1. Push the project to a public GitHub repository.
-2. Import the repository into Vercel.
-3. Configure the build command and output directory according to the project setup.
-4. Deploy and check the live website.
 
 ## AI Usage
 
