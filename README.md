@@ -7,6 +7,7 @@ A responsive landing page created as part of **Prodesk IT Sprint 1**. The goal o
 - **Live URL:[** Add your deployed Vercel URL here.](https://prodesk-it-landing-git-main-reshdev.vercel.app/)
 - **Hosting:** Vercel
 - **Repository:** [Public GitHub repository](https://github.com/btwimreshl/prodesk-it-landing)
+-
 
 ## Screenshots
 
