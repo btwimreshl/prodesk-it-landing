@@ -14,6 +14,12 @@ A responsive landing page created as part of **Prodesk IT Sprint 1**. The goal o
 
 ![Prodesk IT Landing Page](docs/screenshot.png)
 
+![Prodesk IT Landing Page Mobile](docs/screenshotmobile.png)
+
+![Desktop lighthouse score](docs/desktopscore.png)
+
+![Moblie lighthouse score](docs/mobliescore.png)
+
 ## Features
 
 ### Phase 1 – Base MVP
@@ -66,7 +72,6 @@ prodesk-landing-page/
 ├── package.json
 ├── build.mjs
 ├── Prompts.md
-├── CODE_EXPLAINED.md
 ├── README.md
 └── .gitignore
 ```
